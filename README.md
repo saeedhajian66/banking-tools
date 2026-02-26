@@ -1,2 +1,25 @@
-# banking-tools
-Sample projects demonstrating programming skills and financial operations
+# 💰 Banking Loan Calculator
+
+![Loan Calculator Screenshot](screenshot.png)
+
+**یک پروژه نمونه حرفه‌ای برای GitHub و رزومه**  
+
+این پروژه با **Python** طراحی شده تا وام بانکی را با **مبلغ، نرخ سود و مدت زمان** محاسبه کند و **مبلغ قسط ماهانه و کل پرداختی** را نمایش دهد.  
+💡 هدف: نمایش **مهارت برنامه‌نویسی و تجربه بانکی واقعی** حتی با پروژه ساده.
+
+---
+
+## ⚙️ ویژگی‌ها
+- 💸 محاسبه قسط ماهانه  
+- 📊 محاسبه کل مبلغ پرداختی  
+- 🖥️ اجرای ساده در محیط کنسول Python  
+- 📝 مناسب برای GitHub و رزومه  
+
+---
+
+## 📂 نصب و اجرا
+1. نصب Python (نسخه ۳.۶ یا بالاتر)  
+2. دانلود یا clone کردن Repository  
+
+```bash
+python loan_calculator.py
